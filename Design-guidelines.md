@@ -1,3 +1,6 @@
+v1 MVP Hotdish will be a Firefox add-on.
+
+
 # Sessions
 ## Hotdish Session
 A Hotdish session is the initial group mode.  This is a passive tab experience.  Everyone is in the session together, but there is no active collaborating, presenting, or spectating.  Default state is Stumble mode.
