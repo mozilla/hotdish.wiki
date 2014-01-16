@@ -25,4 +25,4 @@ When a user Invites another user to their tab, the user has manually asked anoth
 This feature is when a user pushes their tab page to all other users in a Hotdish session.
 
 # Invite flow
-
+See part of here: https://github.com/mozilla/hotdish/issues/122
